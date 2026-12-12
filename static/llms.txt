@@ -1,0 +1,16 @@
+# Quran Breakdown
+
+> Platform analitik korpus digital Al-Qur'an (114 surat, 6.236 ayat bernomor) dengan ekstraksi akar kata (root), kata dasar (lemma), kelas kata (POS), klasifikasi 9 tema kandungan, dan 4 gaya bahasa (uslub).
+
+## Halaman Utama & Rute
+- `/` — Dashboard analitik utama dengan filter global (Fase Makkiyah/Madaniyah, Juz 1-30, Surat 1-114, POS, 9 Tema, 4 Uslub), Pie Chart, Peta Persebaran 114 Surat, dan Daftar Surat.
+- `/surat/{1..114}` — Analitik lengkap per surat (Pie Chart akar kata & 9 tema) beserta seluruh ayat surat tersebut.
+- `/ayat/{surah}/{ayah}` — Analitik mendalam per ayat, bedah morfologi kata-per-kata, frekuensi global akar kata, dan ayat terkait.
+
+## Dataset JSON Terbuka
+- `/data/quran_aggregates.json` — Statistik agregat korpus (66 KB).
+- `/data/quran_verses.json` — Korpus lengkap 6.236 ayat dengan token morfologi dan skor ekspresi.
+
+## Atribusi Sumber
+- Teks Arab Uthmani: Tanzil.net (CC BY 3.0)
+- Morfologi & Akar Kata: Quranic Arabic Corpus / QUL

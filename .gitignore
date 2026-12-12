@@ -1,0 +1,39 @@
+node_modules
+
+# Output
+.output
+.vercel
+.gemini
+.vscode
+.netlify
+.wrangler
+.cloudflare
+/.svelte-kit
+/build
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+!.env.example
+!.env.test
+
+# Vite
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+# Playwright
+test-results
+playwright-report/
+blob-report/
+
+# Pipeline raw & duplicate processed data (static/data/ is kept for deployment)
+pipeline/data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/

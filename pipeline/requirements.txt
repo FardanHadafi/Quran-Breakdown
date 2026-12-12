@@ -1,0 +1,4 @@
+# Core pipeline (build_dataset.py & fetch_sources.py) uses Python 3.10+ standard library only.
+# Optional packages for extended NLP / Indonesian stemming / AI scoring:
+# Sastrawi>=1.0.1
+# requests>=2.32.0
